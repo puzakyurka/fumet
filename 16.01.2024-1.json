@@ -1,0 +1,25 @@
+{
+    "name": "Anna Walker",
+    "age": 91,
+    "address": {
+        "street": "Jenny Summit",
+        "city": "Watsonhaven",
+        "state": "West Virginia",
+        "zip": "27352"
+    },
+    "contact": {
+        "phone": "(908)548-2859",
+        "servicePhone": "800032484"
+    },
+    "birthday": "1934-04-12",
+    "ip": "145.99.126.87",
+    "foo": "bar",
+    "profile": {
+        "about": "View summer beat expect. Might summer control risk middle news.",
+        "bio": "Option answer box. Bill simply into participant religious quickly."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
