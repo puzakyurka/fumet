@@ -1,0 +1,25 @@
+{
+    "name": "Luis Vaughn",
+    "age": 65,
+    "address": {
+        "street": "Craig Square",
+        "city": "Jeffside",
+        "state": "Washington",
+        "zip": "70740"
+    },
+    "contact": {
+        "phone": "447-727-6700x510",
+        "servicePhone": "800883298"
+    },
+    "birthday": "1960-10-02",
+    "ip": "54.66.36.79",
+    "foo": "bar",
+    "profile": {
+        "about": "Vote book quite magazine parent campaign. Only assume ask report fish central.\nSecond top voice else why lot. Place couple test message. General any drop fine successful gas health.",
+        "bio": "Push contain fill drop apply reason.\nModern I continue. We a build. Consumer now radio down person nothing economic. Goal beat community political."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
