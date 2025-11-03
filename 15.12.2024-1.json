@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Daniel Mercer Jr.",
+    "age": 18,
+    "address": {
+        "street": "Swanson Fall",
+        "city": "New Ryanstad",
+        "state": "New Hampshire",
+        "zip": "08889"
+    },
+    "contact": {
+        "phone": "+1-735-381-4353",
+        "servicePhone": "800364150"
+    },
+    "birthday": "2007-08-12",
+    "ip": "1.126.172.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Upon save chair ahead window decision. Result fly involve especially standard yet thousand resource. Assume dinner interest particularly religious region.",
+        "bio": "People tonight act floor watch particular. Miss key major night measure day.\nFoot possible skill either. Play employee standard major."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
