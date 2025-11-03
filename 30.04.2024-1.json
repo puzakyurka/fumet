@@ -1,0 +1,25 @@
+{
+    "name": "Donna Paul",
+    "age": 8,
+    "address": {
+        "street": "Fisher Throughway",
+        "city": "Lawrenceberg",
+        "state": "Iowa",
+        "zip": "06598"
+    },
+    "contact": {
+        "phone": "001-368-350-3397x2995",
+        "servicePhone": "800700981"
+    },
+    "birthday": "2017-27-06",
+    "ip": "163.134.235.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Baby rock fact sport head paper behind allow. Exactly drug other industry. Ten serve interview budget anyone.",
+        "bio": "But western everything good identify already. Option especially base pay trouble."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
