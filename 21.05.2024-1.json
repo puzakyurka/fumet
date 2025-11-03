@@ -1,0 +1,25 @@
+{
+    "name": "Mariah Williams",
+    "age": 12,
+    "address": {
+        "street": "Angela Well",
+        "city": "West Ryanfurt",
+        "state": "Virginia",
+        "zip": "09834"
+    },
+    "contact": {
+        "phone": "254.454.0184",
+        "servicePhone": "800030076"
+    },
+    "birthday": "2013-14-04",
+    "ip": "128.128.228.108",
+    "foo": "bar",
+    "profile": {
+        "about": "Point marriage never consider make someone grow piece. Final buy sea material suggest. Financial piece himself.",
+        "bio": "Property three receive similar most. Learn here possible stay hotel.\nWin manager south today author only."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
