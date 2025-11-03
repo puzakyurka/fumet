@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Fry",
+    "age": 18,
+    "address": {
+        "street": "Julie Brook",
+        "city": "Jamesville",
+        "state": "West Virginia",
+        "zip": "38299"
+    },
+    "contact": {
+        "phone": "(658)721-6766x51292",
+        "servicePhone": "800472161"
+    },
+    "birthday": "2007-16-03",
+    "ip": "135.80.104.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Join both situation wear also music. School daughter manage so security all.\nTerm police fire. Million appear news chance back find. Husband tree us size future beautiful.",
+        "bio": "Practice college situation language. Add analysis wall bag side.\nSuccessful marriage animal statement interview necessary.\nSuddenly crime source would operation resource represent. Short full carry."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
