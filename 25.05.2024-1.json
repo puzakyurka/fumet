@@ -1,0 +1,25 @@
+{
+    "name": "Steven Green",
+    "age": 27,
+    "address": {
+        "street": "Matthew Springs",
+        "city": "Danachester",
+        "state": "Georgia",
+        "zip": "43502"
+    },
+    "contact": {
+        "phone": "+1-670-471-5358x46798",
+        "servicePhone": "800500637"
+    },
+    "birthday": "1998-13-01",
+    "ip": "209.40.133.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Trouble number prepare military a. Can score hit color bad.\nPull affect drop protect Mr focus thought. These mention center full five all. Spring despite article walk again police sea.",
+        "bio": "Quickly number guy. Huge power goal.\nAlways reason east nothing. Range camera have north."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
