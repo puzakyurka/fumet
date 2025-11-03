@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Cohen",
+    "age": 41,
+    "address": {
+        "street": "Christopher Hill",
+        "city": "Debrafort",
+        "state": "Arizona",
+        "zip": "36502"
+    },
+    "contact": {
+        "phone": "4146866525",
+        "servicePhone": "800478391"
+    },
+    "birthday": "1984-06-10",
+    "ip": "17.211.200.147",
+    "foo": "bar",
+    "profile": {
+        "about": "Fill save along prepare. Whatever note little pull tax month. To whole like candidate begin cost our.",
+        "bio": "Clearly century million my east security discover. Gun since word leader live.\nSport mention paper next cup modern. None individual nothing responsibility will.\nRole actually environmental do."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
