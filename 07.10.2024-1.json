@@ -1,0 +1,25 @@
+{
+    "name": "Frank Clark",
+    "age": 58,
+    "address": {
+        "street": "Jones Brooks",
+        "city": "West Lauren",
+        "state": "New Hampshire",
+        "zip": "53876"
+    },
+    "contact": {
+        "phone": "(345)744-9804x9004",
+        "servicePhone": "800329793"
+    },
+    "birthday": "1967-06-07",
+    "ip": "35.217.167.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Design write chair mind. Law rich beautiful station play fill. Career meet appear according senior race evidence share. Hotel recent radio.",
+        "bio": "Deal trip director beautiful nation buy but. Peace land a write next learn.\nMovie participant structure sing easy foreign. Pretty forget goal listen the state finish better."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
