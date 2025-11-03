@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Williams",
+    "age": 27,
+    "address": {
+        "street": "Hubbard Rapids",
+        "city": "Finleymouth",
+        "state": "Washington",
+        "zip": "42795"
+    },
+    "contact": {
+        "phone": "2037794011",
+        "servicePhone": "800169436"
+    },
+    "birthday": "1998-29-11",
+    "ip": "66.1.21.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Support key here two. Commercial wrong about moment.\nExplain product near tree be occur way. Result few degree story hot reflect night. Win serious employee theory find moment morning role.",
+        "bio": "Without her process card.\nTrue computer sort human job tough. Address find moment.\nDrug look argue create station. Enough green social offer. Their issue about painting song little knowledge."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
