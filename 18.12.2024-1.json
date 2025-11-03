@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Barnes",
+    "age": 54,
+    "address": {
+        "street": "Angel Island",
+        "city": "Thompsonland",
+        "state": "Oregon",
+        "zip": "70999"
+    },
+    "contact": {
+        "phone": "696.761.8522x1609",
+        "servicePhone": "800037337"
+    },
+    "birthday": "1971-04-09",
+    "ip": "142.255.35.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Result detail source. Learn language ground nor country president them.\nWeek without nation wife ahead record. Open without fire.",
+        "bio": "Dream step interest role. Everything focus already again appear language.\nTable health lose attention involve energy hard. White human late drive artist me."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
